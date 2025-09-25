@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    font-family:  Quantico;
+}
+header{
+    background-color: #272C3D;
+    height: 70px;
+}
+.header{
+    display: flex;
+    gap: 600px;
+    padding: 20px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-family: Quantico;
+}
+nav :hover{
+    color: #FF9C28
+}
+.left{
+    margin-left: 30px;
+}
+nav{
+    display: flex;
+    gap: 30px;
+}
+.rayt{
+    display: flex;
+    gap: 100px;
+}
+input{
+    border-radius: 5px;
+    background-color: #404864;
+}
+select{
+    width: 165px;
+    height: 30px;
+    background-color: #00000080 ;
+    color: white;
+    border: none;
+}
+.img{
+    width: 100%;
+}
+.box{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+h1{
+    color: white;
+    text-align: center ;
+}
+
+.p1{
+    width: 323px;
+}
+
+.main_2{
+    background-color: #1B1E27;
+    width: 1350px;
+    margin: 0 auto;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 100px;
+}
+.text{
+    display: flex;
+    gap: 50px;
+    flex-direction: row;
+}
+h3{
+    padding-top: 50px;
+    margin-left: 250px;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    margin-right: 40px;
+    width: 100%;
+    height: 70px;
+    background-color: #272C3D;
+}
+
+.nav_1{
+    display: flex;
+    gap: 50px;
+    margin-left: 1000px;
+}
+.rasim_1{
+    margin-left: 30px;
+}
+.img_1{
+    width: 400px;
+}
+
+.pgl {
+    margin-left: 300px;
+    width: 840px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+
+.pgl_card {
+    display: flex;
+    gap: 40px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+/* 
+.pgl_card-img {
+    width: 50%;
+} */
+
+.pgl_card p {
+    /* width: 30%; */
+}
